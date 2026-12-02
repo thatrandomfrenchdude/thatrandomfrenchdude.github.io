@@ -1,0 +1,225 @@
+{
+  "fetched_at": "2026-09-27T23:52:11.618Z",
+  "events": [
+    {
+      "name": "North County AI Coffee Chat",
+      "slug": "2f1bdv9e",
+      "start_at": "2026-12-05T16:30:00.000Z",
+      "end_at": "2026-12-05T18:30:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "Pannikin Coffee & Tea",
+      "full_address": "Pannikin Coffee & Tea, 322 N Cleveland St suite b, Oceanside, CA 92054, USA",
+      "cover_url": "https://images.lumacdn.com/gallery-images/sl/c8ce2d47-72e2-460a-b60e-090f24eb4bd7.png",
+      "guest_count": 5
+    },
+    {
+      "name": "North County AI Coffee Chat",
+      "slug": "qkalafqc",
+      "start_at": "2026-12-19T16:30:00.000Z",
+      "end_at": "2026-12-19T18:30:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "Pannikin Coffee & Tea",
+      "full_address": "Pannikin Coffee & Tea, 322 N Cleveland St suite b, Oceanside, CA 92054, USA",
+      "cover_url": "https://images.lumacdn.com/gallery-images/sl/c8ce2d47-72e2-460a-b60e-090f24eb4bd7.png",
+      "guest_count": 7
+    },
+    {
+      "name": "North County AI Coffee Chat",
+      "slug": "69wne525",
+      "start_at": "2027-01-09T16:30:00.000Z",
+      "end_at": "2027-01-09T18:30:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "Pannikin Coffee & Tea",
+      "full_address": "Pannikin Coffee & Tea, 322 N Cleveland St suite b, Oceanside, CA 92054, USA",
+      "cover_url": "https://images.lumacdn.com/gallery-images/sl/c8ce2d47-72e2-460a-b60e-090f24eb4bd7.png",
+      "guest_count": null
+    },
+    {
+      "name": "North County AI Coffee Chat",
+      "slug": "739gy4rh",
+      "start_at": "2027-01-30T16:30:00.000Z",
+      "end_at": "2027-01-30T18:30:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "Pannikin Coffee & Tea",
+      "full_address": "Pannikin Coffee & Tea, 322 N Cleveland St suite b, Oceanside, CA 92054, USA",
+      "cover_url": "https://images.lumacdn.com/gallery-images/sl/c8ce2d47-72e2-460a-b60e-090f24eb4bd7.png",
+      "guest_count": null
+    },
+    {
+      "name": "North County AI Coffee Chat",
+      "slug": "n8g6gvkz",
+      "start_at": "2027-02-20T16:30:00.000Z",
+      "end_at": "2027-02-20T18:30:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "Pannikin Coffee & Tea",
+      "full_address": "Pannikin Coffee & Tea, 322 N Cleveland St suite b, Oceanside, CA 92054, USA",
+      "cover_url": "https://images.lumacdn.com/gallery-images/sl/c8ce2d47-72e2-460a-b60e-090f24eb4bd7.png",
+      "guest_count": null
+    },
+    {
+      "name": "North County AI Coffee Chat",
+      "slug": "pl6x6o01",
+      "start_at": "2027-03-13T16:30:00.000Z",
+      "end_at": "2027-03-13T18:30:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "Pannikin Coffee & Tea",
+      "full_address": "Pannikin Coffee & Tea, 322 N Cleveland St suite b, Oceanside, CA 92054, USA",
+      "cover_url": "https://images.lumacdn.com/gallery-images/sl/c8ce2d47-72e2-460a-b60e-090f24eb4bd7.png",
+      "guest_count": null
+    },
+    {
+      "name": "North County AI Coffee Chat",
+      "slug": "qhy5xphy",
+      "start_at": "2027-04-10T15:30:00.000Z",
+      "end_at": "2027-04-10T17:30:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "Pannikin Coffee & Tea",
+      "full_address": "Pannikin Coffee & Tea, 322 N Cleveland St suite b, Oceanside, CA 92054, USA",
+      "cover_url": "https://images.lumacdn.com/gallery-images/sl/c8ce2d47-72e2-460a-b60e-090f24eb4bd7.png",
+      "guest_count": null
+    },
+    {
+      "name": "North County AI Coffee Chat",
+      "slug": "7c6vk2ja",
+      "start_at": "2027-04-24T15:30:00.000Z",
+      "end_at": "2027-04-24T17:30:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "Pannikin Coffee & Tea",
+      "full_address": "Pannikin Coffee & Tea, 322 N Cleveland St suite b, Oceanside, CA 92054, USA",
+      "cover_url": "https://images.lumacdn.com/gallery-images/sl/c8ce2d47-72e2-460a-b60e-090f24eb4bd7.png",
+      "guest_count": null
+    },
+    {
+      "name": "North County AI Coffee Chat",
+      "slug": "dv8h5erl",
+      "start_at": "2027-05-15T15:30:00.000Z",
+      "end_at": "2027-05-15T17:30:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "Pannikin Coffee & Tea",
+      "full_address": "Pannikin Coffee & Tea, 322 N Cleveland St suite b, Oceanside, CA 92054, USA",
+      "cover_url": "https://images.lumacdn.com/gallery-images/sl/c8ce2d47-72e2-460a-b60e-090f24eb4bd7.png",
+      "guest_count": null
+    },
+    {
+      "name": "North County AI Coffee Chat",
+      "slug": "hczbmgcp",
+      "start_at": "2027-06-05T15:30:00.000Z",
+      "end_at": "2027-06-05T17:30:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "Pannikin Coffee & Tea",
+      "full_address": "Pannikin Coffee & Tea, 322 N Cleveland St suite b, Oceanside, CA 92054, USA",
+      "cover_url": "https://images.lumacdn.com/gallery-images/sl/c8ce2d47-72e2-460a-b60e-090f24eb4bd7.png",
+      "guest_count": null
+    },
+    {
+      "name": "North County AI Coffee Chat",
+      "slug": "24mkgs91",
+      "start_at": "2027-06-26T15:30:00.000Z",
+      "end_at": "2027-06-26T17:30:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "Pannikin Coffee & Tea",
+      "full_address": "Pannikin Coffee & Tea, 322 N Cleveland St suite b, Oceanside, CA 92054, USA",
+      "cover_url": "https://images.lumacdn.com/gallery-images/sl/c8ce2d47-72e2-460a-b60e-090f24eb4bd7.png",
+      "guest_count": null
+    },
+    {
+      "name": "North County AI Coffee Chat",
+      "slug": "0oxckr9m",
+      "start_at": "2027-07-17T15:30:00.000Z",
+      "end_at": "2027-07-17T17:30:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "Pannikin Coffee & Tea",
+      "full_address": "Pannikin Coffee & Tea, 322 N Cleveland St suite b, Oceanside, CA 92054, USA",
+      "cover_url": "https://images.lumacdn.com/gallery-images/sl/c8ce2d47-72e2-460a-b60e-090f24eb4bd7.png",
+      "guest_count": null
+    },
+    {
+      "name": "North County AI Coffee Chat",
+      "slug": "jff40f6z",
+      "start_at": "2027-08-07T15:30:00.000Z",
+      "end_at": "2027-08-07T17:30:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "Pannikin Coffee & Tea",
+      "full_address": "Pannikin Coffee & Tea, 322 N Cleveland St suite b, Oceanside, CA 92054, USA",
+      "cover_url": "https://images.lumacdn.com/gallery-images/sl/c8ce2d47-72e2-460a-b60e-090f24eb4bd7.png",
+      "guest_count": null
+    },
+    {
+      "name": "North County AI Coffee Chat",
+      "slug": "ie3emidq",
+      "start_at": "2027-08-28T15:30:00.000Z",
+      "end_at": "2027-08-28T17:30:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "Pannikin Coffee & Tea",
+      "full_address": "Pannikin Coffee & Tea, 322 N Cleveland St suite b, Oceanside, CA 92054, USA",
+      "cover_url": "https://images.lumacdn.com/gallery-images/sl/c8ce2d47-72e2-460a-b60e-090f24eb4bd7.png",
+      "guest_count": null
+    },
+    {
+      "name": "North County AI Coffee Chat",
+      "slug": "ezcr83pi",
+      "start_at": "2027-09-11T15:30:00.000Z",
+      "end_at": "2027-09-11T17:30:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "Pannikin Coffee & Tea",
+      "full_address": "Pannikin Coffee & Tea, 322 N Cleveland St suite b, Oceanside, CA 92054, USA",
+      "cover_url": "https://images.lumacdn.com/gallery-images/sl/c8ce2d47-72e2-460a-b60e-090f24eb4bd7.png",
+      "guest_count": null
+    },
+    {
+      "name": "North County AI Coffee Chat",
+      "slug": "76z05mh3",
+      "start_at": "2027-10-02T15:30:00.000Z",
+      "end_at": "2027-10-02T17:30:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "Pannikin Coffee & Tea",
+      "full_address": "Pannikin Coffee & Tea, 322 N Cleveland St suite b, Oceanside, CA 92054, USA",
+      "cover_url": "https://images.lumacdn.com/gallery-images/sl/c8ce2d47-72e2-460a-b60e-090f24eb4bd7.png",
+      "guest_count": null
+    },
+    {
+      "name": "North County AI Coffee Chat",
+      "slug": "iktw1g99",
+      "start_at": "2027-10-23T15:30:00.000Z",
+      "end_at": "2027-10-23T17:30:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "Pannikin Coffee & Tea",
+      "full_address": "Pannikin Coffee & Tea, 322 N Cleveland St suite b, Oceanside, CA 92054, USA",
+      "cover_url": "https://images.lumacdn.com/gallery-images/sl/c8ce2d47-72e2-460a-b60e-090f24eb4bd7.png",
+      "guest_count": null
+    },
+    {
+      "name": "North County AI Coffee Chat",
+      "slug": "57zhsr4b",
+      "start_at": "2027-11-13T16:30:00.000Z",
+      "end_at": "2027-11-13T18:30:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "Pannikin Coffee & Tea",
+      "full_address": "Pannikin Coffee & Tea, 322 N Cleveland St suite b, Oceanside, CA 92054, USA",
+      "cover_url": "https://images.lumacdn.com/gallery-images/sl/c8ce2d47-72e2-460a-b60e-090f24eb4bd7.png",
+      "guest_count": null
+    },
+    {
+      "name": "North County AI Coffee Chat",
+      "slug": "q8ohgqa2",
+      "start_at": "2027-12-04T16:30:00.000Z",
+      "end_at": "2027-12-04T18:30:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "Pannikin Coffee & Tea",
+      "full_address": "Pannikin Coffee & Tea, 322 N Cleveland St suite b, Oceanside, CA 92054, USA",
+      "cover_url": "https://images.lumacdn.com/gallery-images/sl/c8ce2d47-72e2-460a-b60e-090f24eb4bd7.png",
+      "guest_count": null
+    },
+    {
+      "name": "North County AI Coffee Chat",
+      "slug": "2v0ltb1c",
+      "start_at": "2027-12-18T16:30:00.000Z",
+      "end_at": "2027-12-18T18:30:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "Pannikin Coffee & Tea",
+      "full_address": "Pannikin Coffee & Tea, 322 N Cleveland St suite b, Oceanside, CA 92054, USA",
+      "cover_url": "https://images.lumacdn.com/gallery-images/sl/c8ce2d47-72e2-460a-b60e-090f24eb4bd7.png",
+      "guest_count": null
+    }
+  ]
+}

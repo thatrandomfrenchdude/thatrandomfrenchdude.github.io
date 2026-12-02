@@ -1,0 +1,1 @@
+for(let e of document.querySelectorAll(`a[href="#get-notified"]`))e.addEventListener(`click`,()=>{let e=document.querySelector(`#get-notified input:not([tabindex="-1"])`);setTimeout(()=>e?.focus({preventScroll:!0}))});

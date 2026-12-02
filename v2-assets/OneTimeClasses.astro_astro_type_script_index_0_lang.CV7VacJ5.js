@@ -1,0 +1,1 @@
+import{t as e}from"./dated-list.CMdN_4zW.js";var t=`one-time`,n=e=>`${e} coming up`,r=document.querySelector(`#${t}[data-dated-list]`),i=r?.querySelector(`.rule-meta`);r&&i&&(i.textContent=n(e(r,new Date)));

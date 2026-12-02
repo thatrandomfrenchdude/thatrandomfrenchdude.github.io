@@ -1,6 +1,5 @@
 # https://www.robotstxt.org/robotstxt.html
 User-agent: *
-Disallow: /api/
 Allow: /
 
-Sitemap: https://thatrandomfrenchdude.com/sitemap.xml
+Sitemap: https://www.thatrandomfrenchdude.com/sitemap.xml
